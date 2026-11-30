@@ -3,16 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Night Colony</title>
+<title>Night Colony: Survival Builder</title>
+<meta name="description" content="Build by day, survive the night. Night Colony – survival colony builder for iOS and Android.">
+<meta property="og:title" content="Night Colony: Survival Builder">
+<meta property="og:description" content="Build by day, survive the night. Download on the App Store and Google Play.">
+<meta property="og:image" content="https://ufukhawk.github.io/nightcolony/assets/og.jpg">
+<meta property="og:url" content="https://ufukhawk.github.io/nightcolony/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
+<style>
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:24px 0 8px}
+.hero img.icon{width:112px;height:112px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.hero h1{font-size:32px;margin:6px 0 0}
+.tag{color:var(--acc);font-weight:700;letter-spacing:.08em;font-size:13px;text-transform:uppercase}
+.stores{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:18px 0 6px}
+.store{display:flex;flex-direction:column;align-items:flex-start;min-width:210px;padding:12px 20px;border-radius:14px;text-decoration:none;background:var(--fg);color:#141008;border:2px solid var(--fg)}
+.store:hover,.store:focus-visible{background:var(--acc);border-color:var(--acc);color:#141008}
+@media (max-width:520px){.store{width:100%;max-width:340px}}
+.store small{font-size:12px;opacity:.75}
+.store b{font-size:19px;line-height:1.2}
+.store.alt{background:transparent;color:var(--fg)}
+.store.alt:hover,.store.alt:focus-visible{background:var(--acc);border-color:var(--acc);color:#141008}
+.shots{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}
+.shots img{width:100%;height:auto;border-radius:12px;display:block;border:1px solid rgba(237,227,207,.15)}
+@media (min-width:700px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.shots img:first-child{grid-column:1/-1}}
+footer{margin-top:36px;font-size:13px;color:var(--dim);text-align:center}
+</style>
 </head>
 <body>
 <main>
 <nav><a href="index.html">Night Colony</a><a href="privacy.html">Gizlilik / Privacy</a><a href="support.html">Destek / Support</a></nav>
+
+<div class="hero">
+<img class="icon" src="assets/icon.png" alt="Night Colony icon" width="112" height="112">
+<span class="tag" lang="en">Survival Builder</span>
 <h1>Night Colony</h1>
 <p>Gündüz kur, gece hayatta kal. Ormanın kalbinde köyünü kur, köylülerine iş ver, karanlık çökünce kuleler, ışık ve askerlerle yaratıklara karşı dur.</p>
 <p class="dim">Build by day, survive the night. Found a village in the heart of the forest, put your villagers to work, and hold the line against the creatures of the dark with towers, light and soldiers.</p>
-<p>iOS · iPadOS · macOS · Android</p>
+
+<div class="stores" id="stores">
+<a class="store" id="ios" href="https://apps.apple.com/us/app/night-colony-survival-builder/id6817696553" rel="noopener">
+<small>App Store'dan indir · Download on the</small>
+<b>App Store</b>
+</a>
+<a class="store alt" id="android" href="https://play.google.com/store/apps/details?id=com.game.nightcolony" rel="noopener">
+<small>Google Play'den edinin · Get it on</small>
+<b>Google Play</b>
+</a>
+</div>
+<p class="dim">iPhone · iPad · Mac · Android</p>
+</div>
+
+<div class="shots">
+<img src="assets/02_night.jpg" alt="Night defense: towers and soldiers hold the wall against forest creatures" width="1280" height="720" loading="lazy">
+<img src="assets/01_village.jpg" alt="A growing village by day" width="1280" height="720" loading="lazy">
+<img src="assets/03_build.jpg" alt="Build menu with houses, workshops, walls and towers" width="1280" height="720" loading="lazy">
+</div>
+
+<footer>© 2026 Night Colony · <a href="privacy.html">Gizlilik / Privacy</a> · <a href="support.html">Destek / Support</a></footer>
 </main>
+<script>
+// Android cihazda Google Play butonunu öne al / show Google Play first on Android
+(function(){try{if(/android/i.test(navigator.userAgent)){var s=document.getElementById('stores'),a=document.getElementById('android'),i=document.getElementById('ios');s.insertBefore(a,i);a.classList.remove('alt');i.classList.add('alt');}}catch(e){}})();
+</script>
 </body>
 </html>
