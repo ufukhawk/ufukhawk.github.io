@@ -1,0 +1,16 @@
+{
+  "ios": {
+    "min_version": "1.0.0",
+    "latest_version": "1.0.0",
+    "store_url": "https://apps.apple.com/app/idXXXXXXXXXX"
+  },
+  "message": {
+    "tr": "Oyuna devam etmek için yeni sürümü yükle.",
+    "en": "Install the new version to keep playing."
+  },
+  "android": {
+    "min_version": "1.0.0",
+    "latest_version": "1.0.0",
+    "store_url": "https://play.google.com/store/apps/details?id=com.kingdoms.flags"
+  }
+}
