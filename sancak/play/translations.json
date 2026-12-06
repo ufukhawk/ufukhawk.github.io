@@ -1,0 +1,107 @@
+{
+  "app": "Sancak:Beylikten İmparatorluğa",
+  "package": "com.kingdoms.flags",
+  "source_language": "tr-TR",
+  "translations": {
+    "en-US": {
+      "title": "Sanjak: Principality to Empire",
+      "short_description": "Grow your village into a city and your realm into an empire. Offline strategy.",
+      "full_description": "Start with a small principality. Build an empire.\n\nSanjak is a single-player medieval strategy game. Grow your village, build an economy of lumber, stone and grain, and turn towns into cities. Raise armies, give orders to your generals, clear out bandits and bring rival realms under your banner.\n\n• Settlements that grow from village to city, with storage and population to manage\n• Seasons and harvests: new decisions every year\n• Field battles and sieges with infantry, archers and cavalry\n• Patrol, defend and attack orders for your generals\n• Move your capital and push your borders\n• Three cultures\n• Plays fully offline, progress is saved\n\nSanjak Pro (optional subscription): a daily chest, permanent 4x speed and rewards without ads. Subscriptions renew automatically unless cancelled; manage them in your Google Play subscriptions.\n\nPrivacy: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "de-DE": {
+      "title": "Sanjak: Fürstentum zum Reich",
+      "short_description": "Mach dein Dorf zur Stadt und dein Fürstentum zum Imperium. Offline-Strategie.",
+      "full_description": "Beginne mit einem kleinen Fürstentum. Erschaffe ein Imperium.\n\nSanjak ist ein mittelalterliches Strategiespiel für einen Spieler. Lass dein Dorf wachsen, baue eine Wirtschaft aus Holz, Stein und Getreide auf und mache Städte groß. Stelle Armeen auf, gib deinen Feldherren Befehle, vertreibe Banditen und bringe rivalisierende Reiche unter dein Banner.\n\n• Siedlungen wachsen vom Dorf zur Stadt, mit Lager und Bevölkerung\n• Jahreszeiten und Ernten: jedes Jahr neue Entscheidungen\n• Feldschlachten und Belagerungen mit Infanterie, Bogenschützen und Reiterei\n• Patrouillen-, Verteidigungs- und Angriffsbefehle für Feldherren\n• Verlege deine Hauptstadt und erweitere deine Grenzen\n• Drei Kulturen\n• Komplett offline spielbar, Fortschritt wird gespeichert\n\nSanjak Pro (optionales Abo): tägliche Truhe, dauerhaft 4-fache Geschwindigkeit und Belohnungen ohne Werbung. Abos verlängern sich automatisch, sofern sie nicht gekündigt werden; verwalte sie in deinen Google-Play-Abos.\n\nDatenschutz: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "fr-FR": {
+      "title": "Sanjak : Principauté à Empire",
+      "short_description": "Fais de ton village une ville et de ta principauté un empire. Jeu hors ligne.",
+      "full_description": "Commence avec une petite principauté. Bâtis un empire.\n\nSanjak est un jeu de stratégie médiéval en solo. Développe ton village, bâtis une économie de bois, de pierre et de céréales, et transforme tes bourgs en cités. Lève des armées, donne des ordres à tes généraux, chasse les bandits et rallie les royaumes rivaux sous ta bannière.\n\n• Des colonies qui passent du village à la cité, avec stocks et population à gérer\n• Saisons et récoltes : de nouveaux choix chaque année\n• Batailles rangées et sièges avec infanterie, archers et cavalerie\n• Ordres de patrouille, de défense et d'attaque pour tes généraux\n• Déplace ta capitale et repousse tes frontières\n• Trois cultures\n• Jouable entièrement hors ligne, progression sauvegardée\n\nSanjak Pro (abonnement facultatif) : un coffre quotidien, la vitesse x4 permanente et des récompenses sans publicité. Les abonnements se renouvellent automatiquement sauf résiliation ; gère-les dans tes abonnements Google Play.\n\nConfidentialité: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "es-ES": {
+      "title": "Sanjak: Principado a Imperio",
+      "short_description": "Convierte tu aldea en ciudad y tu principado en imperio. Juega sin conexión.",
+      "full_description": "Empieza con un pequeño principado. Construye un imperio.\n\nSanjak es un juego de estrategia medieval para un jugador. Haz crecer tu aldea, crea una economía de madera, piedra y grano, y convierte tus pueblos en ciudades. Recluta ejércitos, da órdenes a tus generales, acaba con los bandidos y somete a los reinos rivales bajo tu estandarte.\n\n• Asentamientos que crecen de aldea a ciudad, con almacén y población\n• Estaciones y cosechas: nuevas decisiones cada año\n• Batallas campales y asedios con infantería, arqueros y caballería\n• Órdenes de patrulla, defensa y ataque para tus generales\n• Traslada tu capital y amplía tus fronteras\n• Tres culturas\n• Se juega totalmente sin conexión y guarda tu progreso\n\nSanjak Pro (suscripción opcional): un cofre diario, velocidad x4 permanente y recompensas sin anuncios. Las suscripciones se renuevan automáticamente salvo cancelación; gestiónalas en tus suscripciones de Google Play.\n\nPrivacidad: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "es-419": {
+      "title": "Sanjak: Principado a Imperio",
+      "short_description": "Convierte tu aldea en ciudad y tu principado en imperio. Juega sin conexión.",
+      "full_description": "Empieza con un pequeño principado. Construye un imperio.\n\nSanjak es un juego de estrategia medieval para un jugador. Haz crecer tu aldea, arma una economía de madera, piedra y granos, y convierte tus pueblos en ciudades. Recluta ejércitos, dales órdenes a tus generales, elimina a los bandidos y pon a los reinos rivales bajo tu estandarte.\n\n• Asentamientos que crecen de aldea a ciudad, con depósito y población\n• Estaciones y cosechas: nuevas decisiones cada año\n• Batallas en campo abierto y asedios con infantería, arqueros y caballería\n• Órdenes de patrulla, defensa y ataque para tus generales\n• Muda tu capital y expande tus fronteras\n• Tres culturas\n• Se juega completamente sin conexión y guarda tu progreso\n\nSanjak Pro (suscripción opcional): un cofre diario, velocidad x4 permanente y recompensas sin anuncios. Las suscripciones se renuevan automáticamente a menos que las canceles; adminístralas en tus suscripciones de Google Play.\n\nPrivacidad: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "pt-BR": {
+      "title": "Sanjak: Principado ao Império",
+      "short_description": "Transforme sua vila em cidade e seu principado em império. Estratégia offline.",
+      "full_description": "Comece com um pequeno principado. Construa um império.\n\nSanjak é um jogo de estratégia medieval para um jogador. Faça sua vila crescer, monte uma economia de madeira, pedra e grãos e transforme povoados em cidades. Recrute exércitos, dê ordens aos seus generais, elimine bandidos e coloque reinos rivais sob a sua bandeira.\n\n• Assentamentos que crescem de vila a cidade, com armazém e população\n• Estações e colheitas: novas decisões a cada ano\n• Batalhas campais e cercos com infantaria, arqueiros e cavalaria\n• Ordens de patrulha, defesa e ataque para seus generais\n• Mude sua capital e expanda suas fronteiras\n• Três culturas\n• Jogue totalmente offline, com progresso salvo\n\nSanjak Pro (assinatura opcional): um baú diário, velocidade 4x permanente e recompensas sem anúncios. As assinaturas são renovadas automaticamente, a menos que sejam canceladas; gerencie-as nas suas assinaturas do Google Play.\n\nPrivacidade: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "it-IT": {
+      "title": "Sanjak: Principato e Impero",
+      "short_description": "Trasforma il villaggio in città e il principato in impero. Strategia offline.",
+      "full_description": "Parti da un piccolo principato. Costruisci un impero.\n\nSanjak è un gioco di strategia medievale per giocatore singolo. Fai crescere il tuo villaggio, crea un'economia di legno, pietra e grano e trasforma i borghi in città. Recluta eserciti, dai ordini ai tuoi generali, sconfiggi i briganti e porta i regni rivali sotto il tuo stendardo.\n\n• Insediamenti che crescono da villaggio a città, con magazzino e popolazione\n• Stagioni e raccolti: nuove scelte ogni anno\n• Battaglie campali e assedi con fanteria, arcieri e cavalleria\n• Ordini di pattuglia, difesa e attacco per i tuoi generali\n• Sposta la capitale ed espandi i confini\n• Tre culture\n• Si gioca completamente offline, con progressi salvati\n\nSanjak Pro (abbonamento facoltativo): un forziere al giorno, velocità 4x permanente e ricompense senza pubblicità. Gli abbonamenti si rinnovano automaticamente salvo disdetta; gestiscili negli abbonamenti di Google Play.\n\nPrivacy: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "ru-RU": {
+      "title": "Санджак: Княжество и империя",
+      "short_description": "Преврати деревню в город, а княжество — в империю. Стратегия без интернета.",
+      "full_description": "Начни с маленького княжества. Построй империю.\n\nСанджак — однопользовательская средневековая стратегия. Развивай деревню, налаживай добычу дерева, камня и зерна, превращай поселения в города. Собирай армии, отдавай приказы полководцам, уничтожай разбойников и подчиняй соседние земли своему знамени.\n\n• Поселения растут от деревни до города: склад и население под твоим контролем\n• Времена года и урожай: новые решения каждый год\n• Полевые сражения и осады с пехотой, лучниками и конницей\n• Приказы полководцам: патруль, оборона, атака\n• Переноси столицу и расширяй границы\n• Три культуры\n• Полностью офлайн, прогресс сохраняется\n\nСанджак Pro (необязательная подписка): ежедневный сундук, постоянная скорость x4 и награды без рекламы. Подписка продлевается автоматически, если её не отменить; управлять ею можно в подписках Google Play.\n\nКонфиденциальность: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "ja-JP": {
+      "title": "サンジャク：公国から帝国へ",
+      "short_description": "村を都市に、公国を帝国に。オフラインで遊べる中世ストラテジー。",
+      "full_description": "小さな公国から始めて、帝国を築こう。\n\nサンジャクは一人用の中世ストラテジーゲームです。村を発展させ、木材・石材・穀物の経済を整え、町を都市へと成長させましょう。軍を編成し、将軍に命令を下し、山賊を討ち、ライバル国をあなたの旗の下に従えましょう。\n\n• 村から都市へ成長する集落と、倉庫・人口の管理\n• 四季と収穫：毎年新たな決断\n• 歩兵・弓兵・騎兵による野戦と攻城戦\n• 将軍に巡回・防衛・攻撃を命令\n• 首都を移して領土を拡大\n• 3つの文化\n• 完全オフラインでプレイ、進行は自動保存\n\nサンジャクPro（任意のサブスクリプション）：毎日の宝箱、常時4倍速、広告なしで報酬を獲得。 サブスクリプションは解約しない限り自動更新されます。Google Playの定期購入から管理できます。\n\nプライバシー: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "ko-KR": {
+      "title": "산자크: 공국에서 제국으로",
+      "short_description": "마을을 도시로, 공국을 제국으로. 오프라인 중세 전략 게임.",
+      "full_description": "작은 공국에서 시작해 제국을 건설하세요.\n\n산자크는 1인용 중세 전략 게임입니다. 마을을 키우고 목재, 석재, 곡물 경제를 일구어 마을을 도시로 성장시키세요. 군대를 모으고 장군에게 명령을 내려 도적을 소탕하고, 경쟁 왕국을 당신의 깃발 아래 두세요.\n\n• 마을에서 도시로 성장하는 정착지, 창고와 인구 관리\n• 계절과 수확: 해마다 새로운 결정\n• 보병, 궁수, 기병으로 펼치는 야전과 공성전\n• 장군에게 순찰·방어·공격 명령\n• 수도를 옮기고 국경을 넓히세요\n• 세 가지 문화\n• 완전 오프라인 플레이, 진행 상황 저장\n\n산자크 Pro(선택형 구독): 매일 상자, 상시 4배속, 광고 없이 보상 획득. 구독은 해지하지 않으면 자동 갱신되며 Google Play 구독에서 관리할 수 있습니다.\n\n개인정보처리방침: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "zh-CN": {
+      "title": "桑贾克：从公国到帝国",
+      "short_description": "把村庄建成城市，把公国壮大为帝国。离线中世纪策略游戏。",
+      "full_description": "从一个小公国起步，建立属于你的帝国。\n\n《桑贾克》是一款单人中世纪策略游戏。发展村庄，建立木材、石料和粮食经济，把城镇升级为城市。招募军队，向将领下达命令，剿灭盗匪，让敌对势力臣服于你的旗帜之下。\n\n• 从村庄成长为城市的定居点，管理仓库与人口\n• 四季与收成：每年都有新的抉择\n• 步兵、弓兵与骑兵的野战与攻城战\n• 为将领下达巡逻、防守与进攻命令\n• 迁移都城，开疆拓土\n• 三种文化\n• 完全离线游玩，进度自动保存\n\n桑贾克 Pro（可选订阅）：每日宝箱、永久4倍速、无需看广告即可领取奖励。 订阅除非取消否则将自动续订；可在 Google Play 订阅中管理。\n\n隐私政策: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "zh-TW": {
+      "title": "桑賈克：從公國到帝國",
+      "short_description": "把村莊建成城市，把公國壯大為帝國。離線中世紀策略遊戲。",
+      "full_description": "從一個小公國起步，建立屬於你的帝國。\n\n《桑賈克》是一款單人中世紀策略遊戲。發展村莊，建立木材、石料與糧食經濟，將城鎮升級為城市。招募軍隊，對將領下達命令，剿滅盜匪，讓敵對勢力臣服於你的旗幟之下。\n\n• 從村莊成長為城市的聚落，管理倉庫與人口\n• 四季與收成：每年都有新的抉擇\n• 步兵、弓兵與騎兵的野戰與攻城戰\n• 為將領下達巡邏、防守與進攻命令\n• 遷移都城，開疆拓土\n• 三種文化\n• 完全離線遊玩，進度自動儲存\n\n桑賈克 Pro（選用訂閱）：每日寶箱、永久4倍速、免看廣告即可領取獎勵。 訂閱除非取消否則將自動續訂；可在 Google Play 訂閱中管理。\n\n隱私權政策: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "ar": {
+      "title": "سنجق: من إمارة إلى إمبراطورية",
+      "short_description": "حوّل قريتك إلى مدينة وإمارتك إلى إمبراطورية. استراتيجية بلا إنترنت.",
+      "full_description": "ابدأ بإمارة صغيرة وابنِ إمبراطورية.\n\nسنجق لعبة استراتيجية من العصور الوسطى للاعب واحد. طوّر قريتك، وأسّس اقتصادًا من الخشب والحجر والحبوب، وحوّل البلدات إلى مدن. اجمع الجيوش، وأصدر الأوامر لقادتك، وطهّر الطرق من قطاع الطرق، وأخضع الإمارات المنافسة تحت رايتك.\n\n• مستوطنات تنمو من قرية إلى مدينة مع إدارة المخازن والسكان\n• فصول وحصاد: قرارات جديدة كل عام\n• معارك ميدانية وحصارات بالمشاة والرماة والفرسان\n• أوامر الدورية والدفاع والهجوم لقادتك\n• انقل عاصمتك ووسّع حدودك\n• ثلاث ثقافات\n• تُلعب دون إنترنت بالكامل مع حفظ التقدم\n\nسنجق برو (اشتراك اختياري): صندوق يومي، وسرعة 4x دائمة، ومكافآت دون إعلانات. يتجدد الاشتراك تلقائيًا ما لم يُلغَ؛ يمكنك إدارته من اشتراكات Google Play.\n\nالخصوصية: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "hi-IN": {
+      "title": "संजक: रियासत से साम्राज्य तक",
+      "short_description": "अपने गाँव को शहर और रियासत को साम्राज्य बनाएँ। ऑफ़लाइन रणनीति गेम।",
+      "full_description": "एक छोटी रियासत से शुरुआत करें। एक साम्राज्य बनाएँ।\n\nसंजक एक सिंगल-प्लेयर मध्यकालीन रणनीति गेम है। अपने गाँव को बढ़ाएँ, लकड़ी, पत्थर और अनाज की अर्थव्यवस्था बनाएँ और कस्बों को शहरों में बदलें। सेनाएँ खड़ी करें, सेनापतियों को आदेश दें, डाकुओं का सफ़ाया करें और विरोधी राज्यों को अपने झंडे तले लाएँ।\n\n• गाँव से शहर तक बढ़ती बस्तियाँ, भंडार और आबादी का प्रबंधन\n• मौसम और फ़सल: हर साल नए फ़ैसले\n• पैदल सेना, तीरंदाज़ों और घुड़सवारों के साथ युद्ध और घेराबंदी\n• सेनापतियों को गश्त, रक्षा और हमले के आदेश\n• राजधानी बदलें और सीमाएँ बढ़ाएँ\n• तीन संस्कृतियाँ\n• पूरी तरह ऑफ़लाइन, प्रगति सहेजी जाती है\n\nसंजक Pro (वैकल्पिक सदस्यता): रोज़ाना संदूक, हमेशा 4x गति और बिना विज्ञापन के इनाम। सदस्यता रद्द न करने पर अपने-आप नवीनीकृत होती है; इसे Google Play सदस्यता में प्रबंधित करें।\n\nगोपनीयता: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "id": {
+      "title": "Sanjak: Kadipaten & Kekaisaran",
+      "short_description": "Ubah desamu jadi kota dan kadipatenmu jadi kekaisaran. Strategi offline.",
+      "full_description": "Mulai dari kadipaten kecil. Bangun sebuah kekaisaran.\n\nSanjak adalah game strategi abad pertengahan untuk satu pemain. Kembangkan desamu, bangun ekonomi kayu, batu, dan gandum, lalu ubah permukiman menjadi kota. Bentuk pasukan, beri perintah kepada jenderalmu, basmi bandit, dan taklukkan kerajaan saingan di bawah panjimu.\n\n• Permukiman yang tumbuh dari desa ke kota, dengan gudang dan penduduk\n• Musim dan panen: keputusan baru setiap tahun\n• Pertempuran terbuka dan pengepungan dengan infanteri, pemanah, dan kavaleri\n• Perintah patroli, bertahan, dan menyerang untuk jenderal\n• Pindahkan ibu kota dan perluas wilayah\n• Tiga budaya\n• Bisa dimainkan sepenuhnya offline, progres tersimpan\n\nSanjak Pro (langganan opsional): peti harian, kecepatan 4x permanen, dan hadiah tanpa iklan. Langganan diperpanjang otomatis kecuali dibatalkan; kelola di langganan Google Play.\n\nPrivasi: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "pl-PL": {
+      "title": "Sanjak: Księstwo i Imperium",
+      "short_description": "Zmień wioskę w miasto, a księstwo w imperium. Strategia offline.",
+      "full_description": "Zacznij od małego księstwa. Zbuduj imperium.\n\nSanjak to średniowieczna gra strategiczna dla jednego gracza. Rozwijaj wioskę, buduj gospodarkę opartą na drewnie, kamieniu i zbożu, zamieniaj osady w miasta. Werbuj armie, wydawaj rozkazy dowódcom, rozpraw się z bandytami i podporządkuj rywalizujące księstwa swojemu sztandarowi.\n\n• Osady rosnące od wioski do miasta, z magazynem i ludnością\n• Pory roku i żniwa: co roku nowe decyzje\n• Bitwy w polu i oblężenia z piechotą, łucznikami i jazdą\n• Rozkazy patrolu, obrony i ataku dla dowódców\n• Przenieś stolicę i poszerzaj granice\n• Trzy kultury\n• Gra w pełni offline, postęp jest zapisywany\n\nSanjak Pro (opcjonalna subskrypcja): codzienna skrzynia, stała prędkość x4 i nagrody bez reklam. Subskrypcja odnawia się automatycznie, chyba że zostanie anulowana; zarządzaj nią w subskrypcjach Google Play.\n\nPrywatność: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "nl-NL": {
+      "title": "Sanjak: Vorstendom tot Rijk",
+      "short_description": "Maak van je dorp een stad en van je vorstendom een rijk. Offline strategie.",
+      "full_description": "Begin met een klein vorstendom. Bouw een rijk.\n\nSanjak is een middeleeuwse strategiegame voor één speler. Laat je dorp groeien, bouw een economie van hout, steen en graan en maak van dorpen steden. Stel legers samen, geef je generaals bevelen, verdrijf bandieten en breng rivaliserende rijken onder jouw banier.\n\n• Nederzettingen die groeien van dorp tot stad, met opslag en bevolking\n• Seizoenen en oogsten: elk jaar nieuwe keuzes\n• Veldslagen en belegeringen met infanterie, boogschutters en ruiterij\n• Patrouille-, verdedigings- en aanvalsbevelen voor generaals\n• Verplaats je hoofdstad en vergroot je grenzen\n• Drie culturen\n• Volledig offline te spelen, voortgang wordt opgeslagen\n\nSanjak Pro (optioneel abonnement): dagelijkse kist, permanent 4x snelheid en beloningen zonder advertenties. Abonnementen worden automatisch verlengd tenzij je opzegt; beheer ze in je Google Play-abonnementen.\n\nPrivacy: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "vi": {
+      "title": "Sanjak: Vương Quốc đến Đế Chế",
+      "short_description": "Biến làng thành thành phố, thân vương quốc thành đế chế. Chiến thuật offline.",
+      "full_description": "Khởi đầu từ một thân vương quốc nhỏ. Xây dựng đế chế.\n\nSanjak là game chiến thuật trung cổ chơi đơn. Phát triển làng mạc, xây dựng nền kinh tế gỗ, đá và lương thực, nâng thị trấn thành thành phố. Chiêu mộ quân đội, ra lệnh cho tướng lĩnh, dẹp loạn thổ phỉ và thu phục các vương quốc đối thủ dưới ngọn cờ của bạn.\n\n• Khu định cư phát triển từ làng lên thành phố, quản lý kho và dân số\n• Bốn mùa và mùa vụ: quyết định mới mỗi năm\n• Dã chiến và công thành với bộ binh, cung thủ và kỵ binh\n• Ra lệnh tuần tra, phòng thủ và tấn công cho tướng lĩnh\n• Dời đô và mở rộng bờ cõi\n• Ba nền văn hóa\n• Chơi hoàn toàn offline, tiến trình được lưu\n\nSanjak Pro (gói đăng ký tùy chọn): rương mỗi ngày, tốc độ 4x vĩnh viễn và nhận thưởng không cần xem quảng cáo. Gói đăng ký tự động gia hạn trừ khi bị hủy; quản lý trong mục gói đăng ký của Google Play.\n\nQuyền riêng tư: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "th": {
+      "title": "ซันจัก: จากราชรัฐสู่จักรวรรดิ",
+      "short_description": "เปลี่ยนหมู่บ้านเป็นเมือง และราชรัฐเป็นจักรวรรดิ เกมวางแผนแบบออฟไลน์",
+      "full_description": "เริ่มจากราชรัฐเล็กๆ แล้วสร้างจักรวรรดิของคุณ\n\nซันจักเป็นเกมวางแผนยุคกลางแบบเล่นคนเดียว พัฒนาหมู่บ้าน สร้างเศรษฐกิจจากไม้ หิน และธัญพืช ยกระดับชุมชนให้เป็นเมือง รวบรวมกองทัพ สั่งการแม่ทัพ ปราบโจร และนำแคว้นคู่แข่งมาอยู่ใต้ธงของคุณ\n\n• ชุมชนที่เติบโตจากหมู่บ้านสู่เมือง พร้อมจัดการคลังและประชากร\n• ฤดูกาลและการเก็บเกี่ยว: การตัดสินใจใหม่ทุกปี\n• สมรภูมิกลางแจ้งและการล้อมเมืองด้วยทหารราบ พลธนู และทหารม้า\n• สั่งแม่ทัพลาดตระเวน ป้องกัน และโจมตี\n• ย้ายเมืองหลวงและขยายพรมแดน\n• สามวัฒนธรรม\n• เล่นออฟไลน์ได้ทั้งหมด บันทึกความคืบหน้าอัตโนมัติ\n\nซันจัก Pro (การสมัครสมาชิกเสริม): หีบรายวัน ความเร็ว 4 เท่าถาวร และรับรางวัลโดยไม่ต้องดูโฆษณา การสมัครสมาชิกจะต่ออายุอัตโนมัติเว้นแต่จะยกเลิก จัดการได้ในการสมัครใช้บริการของ Google Play\n\nความเป็นส่วนตัว: https://ufukhawk.github.io/sancak/privacy.html"
+    },
+    "uk": {
+      "title": "Санджак: Князівство й імперія",
+      "short_description": "Перетвори село на місто, а князівство — на імперію. Стратегія без інтернету.",
+      "full_description": "Почни з маленького князівства. Збудуй імперію.\n\nСанджак — однокористувацька середньовічна стратегія. Розвивай село, налагоджуй видобуток деревини, каменю та зерна, перетворюй поселення на міста. Збирай армії, віддавай накази воєначальникам, знищуй розбійників і підкорюй сусідні землі своєму стягу.\n\n• Поселення ростуть від села до міста: склад і населення під твоїм контролем\n• Пори року та врожаї: нові рішення щороку\n• Польові битви й облоги з піхотою, лучниками та кіннотою\n• Накази воєначальникам: патруль, оборона, атака\n• Переноси столицю й розширюй кордони\n• Три культури\n• Повністю офлайн, прогрес зберігається\n\nСанджак Pro (необов'язкова підписка): щоденна скриня, постійна швидкість x4 та нагороди без реклами. Підписка поновлюється автоматично, якщо її не скасувати; керуй нею в підписках Google Play.\n\nКонфіденційність: https://ufukhawk.github.io/sancak/privacy.html"
+    }
+  }
+}
