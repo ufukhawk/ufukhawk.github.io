@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>relay</title></head><body>
+<p id="s">Aktarılıyor…</p>
+<script>
+// Mağaza konsoluna (açan pencere) görselleri iletir. Kullanım: relay.html?f=yol1,yol2
+(async () => {
+  const target = window.opener || window.parent;
+  const files = (new URLSearchParams(location.search).get('f') || '').split(',').filter(Boolean);
+  for (const f of files) {
+    const r = await fetch(f, {cache: 'no-store'});
+    const blob = await r.blob();
+    target.postMessage({kind: 'shot', name: f.split('/').pop(), path: f, blob}, '*');
+  }
+  target.postMessage({kind: 'shot-done', count: files.length}, '*');
+  document.getElementById('s').textContent = files.length + ' dosya iletildi. Bu sekmeyi kapatabilirsin.';
+})();
+</script></body></html>
