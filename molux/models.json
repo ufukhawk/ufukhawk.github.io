@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "qwen3.5-2b",
+      "name": "Qwen 3.5 2B",
+      "description": {
+        "tr": "Günlük kullanım için önerilen, 201 dil",
+        "en": "Recommended for everyday use, 201 languages"
+      },
+      "sizeBytes": 1280835840,
+      "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf",
+      "filename": "qwen3.5-2b-q4km.gguf",
+      "category": "fast",
+      "pro": false,
+      "template": "qwen35",
+      "minRamGb": 4,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "qwen3.5-0.8b",
+      "name": "Qwen 3.5 0.8B",
+      "description": {
+        "tr": "En hafif model, anında yanıt",
+        "en": "Lightest model, instant replies"
+      },
+      "sizeBytes": 532517120,
+      "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf",
+      "filename": "qwen3.5-0.8b-q4km.gguf",
+      "category": "fast",
+      "pro": false,
+      "template": "qwen35",
+      "minRamGb": 3,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "qwen2.5-1.5b",
+      "name": "Qwen 2.5 1.5B",
+      "description": {
+        "tr": "Hızlı, çok dilli (Türkçe destekler)",
+        "en": "Fast and multilingual"
+      },
+      "sizeBytes": 986048768,
+      "url": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF/resolve/9eadc66189c7641e1ddd226b8267a9119b2ce2d4/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+      "filename": "qwen2.5-1.5b-instruct-q4km.gguf",
+      "category": "fast",
+      "pro": false,
+      "template": "chatml",
+      "minRamGb": 4,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "smollm2-1.7b",
+      "name": "SmolLM2 1.7B",
+      "description": {
+        "tr": "Hugging Face'in hızlı modeli (İngilizce)",
+        "en": "Fast model by Hugging Face (English)"
+      },
+      "sizeBytes": 1055609824,
+      "url": "https://huggingface.co/bartowski/SmolLM2-1.7B-Instruct-GGUF/resolve/1f03464768bfcc0319fc50da8ff5fb20b6417ba2/SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "filename": "smollm2-1.7b-instruct-q4km.gguf",
+      "category": "fast",
+      "pro": false,
+      "template": "chatml",
+      "minRamGb": 4,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "qwen2.5-0.5b",
+      "name": "Qwen 2.5 0.5B",
+      "description": {
+        "tr": "Eski hafif model",
+        "en": "Older light model"
+      },
+      "sizeBytes": 397808192,
+      "url": "https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF/resolve/41ba88dbac95fed2528c92514c131d73eb5a174b/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+      "filename": "qwen2.5-0.5b-instruct-q4km.gguf",
+      "category": "fast",
+      "pro": false,
+      "template": "chatml",
+      "minRamGb": 3,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "available": false
+    },
+    {
+      "id": "qwen3.5-4b",
+      "name": "Qwen 3.5 4B",
+      "description": {
+        "tr": "Telefonda en iyi genel kalite",
+        "en": "Best overall quality on a phone"
+      },
+      "sizeBytes": 2740937888,
+      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+      "filename": "qwen3.5-4b-q4km.gguf",
+      "category": "balanced",
+      "pro": true,
+      "template": "qwen35",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "gemma-4-e2b",
+      "name": "Gemma 4 E2B",
+      "description": {
+        "tr": "Google'ın mobil modeli, doğal sohbet",
+        "en": "Google's mobile model, natural conversation"
+      },
+      "sizeBytes": 3106738272,
+      "url": "https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF/resolve/0314792d7f1f7e229411f620751375812bb9faf2/gemma-4-E2B-it-Q4_K_M.gguf",
+      "filename": "gemma-4-e2b-it-q4km.gguf",
+      "category": "balanced",
+      "pro": true,
+      "template": "gemma4",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "phi3.5-mini",
+      "name": "Phi-3.5 Mini",
+      "description": {
+        "tr": "Microsoft'un verimli 3.8B modeli",
+        "en": "Efficient 3.8B model by Microsoft"
+      },
+      "sizeBytes": 2393232672,
+      "url": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "filename": "phi3.5-mini-instruct-q4km.gguf",
+      "category": "balanced",
+      "pro": true,
+      "template": "phi3",
+      "minRamGb": 6,
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/blob/main/LICENSE"
+    },
+    {
+      "id": "qwen2.5-7b",
+      "name": "Qwen 2.5 7B",
+      "description": {
+        "tr": "Güçlü çok dilli model — yüksek bellek",
+        "en": "Powerful multilingual model — high memory"
+      },
+      "sizeBytes": 4683074240,
+      "url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/8911e8a47f92bac19d6f5c64a2e2095bd2f7d031/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+      "filename": "qwen2.5-7b-instruct-q4km.gguf",
+      "category": "powerful",
+      "pro": true,
+      "template": "chatml",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "qwen2.5-7b-q4_0",
+      "name": "Qwen 2.5 7B Q4_0",
+      "description": {
+        "tr": "Dengeli hız — orta kalite",
+        "en": "Balanced speed — medium quality"
+      },
+      "sizeBytes": 4444121792,
+      "url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/8911e8a47f92bac19d6f5c64a2e2095bd2f7d031/Qwen2.5-7B-Instruct-Q4_0.gguf",
+      "filename": "qwen2.5-7b-instruct-q40.gguf",
+      "category": "powerful",
+      "pro": true,
+      "template": "chatml",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "available": false
+    },
+    {
+      "id": "qwen2.5-7b-q3km",
+      "name": "Qwen 2.5 7B Q3_K_M",
+      "description": {
+        "tr": "Daha az bellek kullanır",
+        "en": "Uses less memory"
+      },
+      "sizeBytes": 3808391872,
+      "url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF/resolve/8911e8a47f92bac19d6f5c64a2e2095bd2f7d031/Qwen2.5-7B-Instruct-Q3_K_M.gguf",
+      "filename": "qwen2.5-7b-instruct-q3km.gguf",
+      "category": "powerful",
+      "pro": true,
+      "template": "chatml",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "available": false
+    },
+    {
+      "id": "mistral-7b",
+      "name": "Mistral 7B",
+      "description": {
+        "tr": "İyi talimat takibi — yüksek bellek",
+        "en": "Follows instructions well — high memory"
+      },
+      "sizeBytes": 4372812000,
+      "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+      "filename": "mistral-7b-instruct-v0.3-q4km.gguf",
+      "category": "powerful",
+      "pro": true,
+      "template": "mistral",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "id": "mistral-7b-q3km",
+      "name": "Mistral 7B Q3_K_M",
+      "description": {
+        "tr": "Daha az bellek kullanır",
+        "en": "Uses less memory"
+      },
+      "sizeBytes": 3522941152,
+      "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q3_K_M.gguf",
+      "filename": "mistral-7b-instruct-v0.3-q3km.gguf",
+      "category": "powerful",
+      "pro": true,
+      "template": "mistral",
+      "minRamGb": 8,
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "available": false
+    },
+    {
+      "id": "deepseek-r1-1.5b",
+      "name": "DeepSeek R1 1.5B",
+      "description": {
+        "tr": "Adım adım düşünme, matematik ve mantık",
+        "en": "Step-by-step thinking, math and logic"
+      },
+      "sizeBytes": 1117320800,
+      "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/resolve/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf",
+      "filename": "deepseek-r1-1.5b-q4km.gguf",
+      "category": "reasoning",
+      "pro": true,
+      "template": "deepseek",
+      "minRamGb": 4,
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/main/LICENSE"
+    },
+    {
+      "id": "deepseek-r1-7b",
+      "name": "DeepSeek R1 7B",
+      "description": {
+        "tr": "En güçlü akıl yürütme — yüksek bellek",
+        "en": "Strongest reasoning — high memory"
+      },
+      "sizeBytes": 4683073504,
+      "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF/resolve/361004151d4f4f6b446dc5e6d46fbf4422a80d5f/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf",
+      "filename": "deepseek-r1-7b-q4km.gguf",
+      "category": "reasoning",
+      "pro": true,
+      "template": "deepseek",
+      "minRamGb": 8,
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/main/LICENSE"
+    },
+    {
+      "id": "deepseek-r1-7b-q4_0",
+      "name": "DeepSeek R1 7B Q4_0",
+      "description": {
+        "tr": "Dengeli hız — orta kalite",
+        "en": "Balanced speed — medium quality"
+      },
+      "sizeBytes": 4444121056,
+      "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF/resolve/361004151d4f4f6b446dc5e6d46fbf4422a80d5f/DeepSeek-R1-Distill-Qwen-7B-Q4_0.gguf",
+      "filename": "deepseek-r1-7b-q40.gguf",
+      "category": "reasoning",
+      "pro": true,
+      "template": "deepseek",
+      "minRamGb": 8,
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/main/LICENSE",
+      "available": false
+    },
+    {
+      "id": "deepseek-r1-7b-q3km",
+      "name": "DeepSeek R1 7B Q3_K_M",
+      "description": {
+        "tr": "Daha az bellek kullanır",
+        "en": "Uses less memory"
+      },
+      "sizeBytes": 3808391136,
+      "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF/resolve/361004151d4f4f6b446dc5e6d46fbf4422a80d5f/DeepSeek-R1-Distill-Qwen-7B-Q3_K_M.gguf",
+      "filename": "deepseek-r1-7b-q3km.gguf",
+      "category": "reasoning",
+      "pro": true,
+      "template": "deepseek",
+      "minRamGb": 8,
+      "license": "MIT",
+      "licenseUrl": "https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/main/LICENSE",
+      "available": false
+    }
+  ],
+  "retiredFiles": [
+    "qwen2.5-3b-instruct-q4km.gguf",
+    "mistral-7b-instruct-v0.3-q40.gguf"
+  ]
+}
